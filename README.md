@@ -46,7 +46,7 @@ During setup you can pick the interface language (English by default, 52 locales
 
 ## Documentation
 
-See the [wiki](https://github.com/mc7cubesru-ship-it/CubenorixLauncher/wiki) for install, server hosting, languages and troubleshooting.
+Guides live in the repository: [docs/wiki](docs/wiki) — install, server hosting, mods, troubleshooting. The same pages can be published to the GitHub wiki.
 
 ## Security
 
@@ -59,3 +59,4 @@ See the [wiki](https://github.com/mc7cubesru-ship-it/CubenorixLauncher/wiki) for
 
 - The installer is not code-signed, so Windows SmartScreen may warn.
 - This repository publishes builds only; no source code is included.
+
